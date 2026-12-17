@@ -2,26 +2,17 @@
 
 int main()
 {
-    int a, b;
+    float length, width, area;
 
-    printf("Enter first number: ");
-    scanf("%d", &a);
+    printf("Enter length: ");
+    scanf("%f", &length);
 
-    printf("Enter second number: ");
-    scanf("%d", &b);
+    printf("Enter width: ");
+    scanf("%f", &width);
 
-    printf("\nAddition = %d\n", a + b);
-    printf("Subtraction = %d\n", a - b);
-    printf("Multiplication = %d\n", a * b);
+    area = length * width;
 
-    if (b != 0)
-    {
-        printf("Division = %.2f\n", (float)a / b);
-    }
-    else
-    {
-        printf("Division is not possible.\n");
-    }
+    printf("Area of Rectangle = %.2f\n", area);
 
     return 0;
 }
