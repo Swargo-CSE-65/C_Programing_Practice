@@ -1,4 +1,4 @@
-# Day 07 - Functions in C
+# Day 11 - Functions in C
 
 This folder contains my C programming practice problems based on **Functions**.
 
