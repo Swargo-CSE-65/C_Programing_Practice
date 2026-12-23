@@ -1,0 +1,73 @@
+# 📊 Day 15 – Sorting Algorithms in C
+
+Welcome to **Day 15 of my C Programming Journey!**
+
+In this section, I practiced sorting algorithms and learned how to arrange array elements in ascending and descending order.
+
+## 📚 Topics Covered
+
+- Introduction to Sorting
+- Bubble Sort
+- Selection Sort
+- Insertion Sort
+- Ascending Order
+- Descending Order
+- Sorting Arrays
+- Sorting Strings
+- Swapping Elements
+- Sorting Algorithm Comparison
+
+## 📂 Suggested Programs
+
+| No. | Program Name | Description |
+|---|---|---|
+| 01 | Bubble Sort | Sort using Bubble Sort |
+| 02 | Selection Sort | Sort using Selection Sort |
+| 03 | Insertion Sort | Sort using Insertion Sort |
+| 04 | Ascending Order | Sort numbers in ascending order |
+| 05 | Descending Order | Sort numbers in descending order |
+| 06 | Sort Even and Odd | Arrange even and odd numbers |
+| 07 | Sort Positive Negative | Arrange positive and negative numbers |
+| 08 | Sort Characters | Sort characters alphabetically |
+| 09 | Sort Strings | Sort strings alphabetically |
+| 10 | Compare Sorting Algorithms | Compare sorting methods |
+
+## 🔑 Important Algorithms
+
+| Algorithm | Basic Idea |
+|---|---|
+| Bubble Sort | Compare and swap adjacent elements |
+| Selection Sort | Select the smallest element |
+| Insertion Sort | Insert elements into the correct position |
+
+## 🛠️ Tools Used
+
+- Language: C
+- Compiler: OnlineGDB / Programiz
+- Platform: Android / Mobile
+- Version Control: Git & GitHub
+
+## 🎯 Learning Goals
+
+- Understand sorting algorithms.
+- Implement Bubble Sort.
+- Implement Selection Sort.
+- Implement Insertion Sort.
+- Arrange elements in ascending and descending order.
+- Improve array manipulation skills.
+- Understand basic sorting complexity.
+
+## 📈 Progress
+
+- [ ] Bubble Sort
+- [ ] Selection Sort
+- [ ] Insertion Sort
+- [ ] Ascending Order
+- [ ] Descending Order
+- [ ] Sorting Characters and Strings
+
+## 👨‍💻 About This Repository
+
+This folder is part of my C Programming learning journey as a Computer Science and Engineering student.
+
+**Keep Practicing, Keep Improving! 🚀**
