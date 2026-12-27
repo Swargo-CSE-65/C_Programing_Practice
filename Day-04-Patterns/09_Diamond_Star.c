@@ -8,7 +8,9 @@ int main()
     scanf("%d", &n);
 
     // Upper Part
-    for(i=n; i>=1; i--)
+    
+    
+    for(i=1; i<=n; i++)
     {
         for(j=1; j<=n-i; j++)
         {
@@ -24,7 +26,9 @@ int main()
     }
 
     // Lower Part
-    for(i=2; i<=n; i++)
+    
+    
+    for(i=n-1; i>=1; i--)
     {
         for(j=1; j<=n-i; j++)
         {
